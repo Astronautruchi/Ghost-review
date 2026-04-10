@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peer Review Report - Manuscript #JWST-2023-089</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --surface: #1e293b;
+            --border: #334155;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --critical: #ef4444;
+            --warning: #f59e0b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            color: var(--accent);
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .card {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .abstract-content {
+            color: var(--text-muted);
+            font-style: italic;
+            padding-left: 1rem;
+            border-left: 3px solid var(--border);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .metadata {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            background: rgba(0,0,0,0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+
+        .metadata-item span:first-child {
+            display: block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .reviewer-verdict {
+            border-top: 4px solid var(--critical);
+        }
+
+        .verdict-header {
+            color: var(--critical);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .badge {
+            background: rgba(239, 68, 68, 0.15);
+            color: var(--critical);
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .critique-block {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px dashed var(--border);
+        }
+
+        .critique-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .critique-title {
+            color: var(--warning);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .critique-text {
+            color: var(--text-muted);
+            margin-bottom: 1.25rem;
+        }
+
+        .improvement-box {
+            background: rgba(56, 189, 248, 0.05);
+            border-left: 3px solid var(--accent);
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .improvement-box h4 {
+            color: var(--accent);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .improvement-box p {
+            color: var(--text-main);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 600px) {
+            .metadata {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header class="header">
+        <h1>Adversarial Peer Review</h1>
+        <p>Ghost Review Protocol // Science Directorate</p>
+    </header>
+
+    <div class="card">
+        <h2 class="card-title">Subject Manuscript Profile</h2>
+        <div class="metadata">
+            <div class="metadata-item">
+                <span>Title</span>
+                <span>First Detection of Carbon Dioxide in an Exoplanet Atmosphere with JWST</span>
+            </div>
+            <div class="metadata-item">
+                <span>Domain</span>
+                <span>Astrophysics / Exoplanetary Science</span>
+            </div>
+        </div>
+        
+        <h3 style="font-size: 0.9rem; color: var(--text-main); margin-bottom: 0.5rem;">Target Abstract:</h3>
+        <div class="abstract-content">
+            "Carbon dioxide (CO2) is a key chemical species that is found in a wide range of planetary atmospheres. In the context of exoplanets, CO2 is an indicator of the metal enrichment (i.e., metallicity), which hints at the planet's formation process... Here we report the detection of CO2 in the atmosphere of the gas-giant exoplanet WASP-39b from transmission spectroscopy observations obtained with the JWST Near-Infrared Spectrograph (NIRSpec). The data, spanning 3.0-5.5 micrometers, show a prominent CO2 absorption feature centered at 4.3 micrometers with a significance of 26-sigma. The observations are well-matched by atmospheric models with a solar-like metallicity and a sub-solar carbon-to-oxygen (C/O) ratio. The detection of CO2 indicates that the atmosphere of WASP-39b is enriched in heavy elements, suggesting a formation scenario involving solid accretion."
+        </div>
+    </div>
+
+    <div class="card reviewer-verdict">
+        <div class="verdict-header">
+            <span>Reviewer 2 Comments</span>
+            <span class="badge">Major Revisions Required</span>
+        </div>
+
+        <div class="critique-content">
+            <p style="margin-bottom: 2rem; color: var(--text-main);">
+                While the manuscript presents an impressive 26-sigma detection using early JWST NIRSpec data, the interpretive claims regarding atmospheric composition and formation history are substantially overstated and poorly constrained. Before publication can be considered, the authors must address several critical analytical shortcomings.
+            </p>
+
+            <div class="critique-block">
+                <h3 class="critique-title">Major Flaw 1: Unresolved Degeneracies in Prior Assumptions</h3>
+                <p class="critique-text">
+                    The authors claim the data is "well-matched by atmospheric models with a solar-like metallicity." This exhibits severe confirmation bias. The manuscript fails to explore or demonstrate the posterior distributions separating metallicity constraints from the confounding effects of high-altitude clouds or photochemical hazes. Claiming a specific metallicity based on a single chemical species detection is premature without robustly exploring the full parameter space.
+                </p>
+                <div class="improvement-box">
+                    <h4>Required Action</h4>
+                    <p>Conduct and present a full Bayesian atmospheric retrieval analysis. The authors must include corner plots demonstrating the posterior distributions of metallicity alongside C/O ratio and cloud opacities, explicitly quantifying the degeneracy between these parameters.</p>
+                </div>
+            </div>
+
+            <div class="critique-block">
+                <h3 class="critique-title">Major Flaw 2: Overreliance on a Single Data Pipeline</h3>
+                <p class="critique-text">
+                    The reported 26-sigma significance is derived from a newly commissioned instrument undergoing active calibration. The authors do not adequately account for early-cycle systemic artifacts (such as 1/f noise or slit-loss variations). A high signal-to-noise ratio does not equate to high accuracy if the underlying reduction pipeline introduces subtle systematic structures that mimic or amplify the 4.3 micrometer feature.
+                </p>
+                <div class="improvement-box">
+                    <h4>Required Action</h4>
+                    <p>Process the raw Time Series Observations (TSO) through at least two independent, open-source reduction pipelines (e.g., Eureka! and Tiberius). Demonstrate that the magnitude of the CO2 feature remains statistically consistent across different detrending methods before claiming 26-sigma confidence.</p>
+                </div>
+            </div>
+
+            <div class="critique-block">
+                <h3 class="critique-title">Major Flaw 3: Leptokurtic Leap to "Solid Accretion"</h3>
+                <p class="critique-text">
+                    The abstract concludes that the presence of heavy elements "suggests a formation scenario involving solid accretion." This is an unacceptable logical leap. While planetesimal/pebble accretion can enrich an envelope, core-accretion models with late-stage gas disk depletion can also produce metal-enriched atmospheres without requiring purely "solid accretion." The authors present no dynamical or chemical modeling to rule out alternative planetary formation pathways.
+                </p>
+                <div class="improvement-box">
+                    <h4>Required Action</h4>
+                    <p>Remove the definitive claim regarding solid accretion from the abstract. In the discussion section, the authors must provide a comparative analysis of competing planet-formation models (e.g., core accretion vs. pebble accretion) and acknowledge that simply detecting CO2 is insufficient to uniquely constrain WASP-39b’s specific accretion history.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
